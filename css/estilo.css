@@ -884,15 +884,113 @@ section {
     grid-template-columns: 1fr;
   }
 
-  .hero__content {
-    margin: 0 auto;
+  /* Hero mobile: sem faixa branca, altura reduzida, foto ancorada à direita */
+  .hero {
+    margin-top: 0;
+    min-height: 88vh;
+    min-height: 88svh;
+    padding-top: 70px;
   }
 
+  /* Foto do hero no mobile: rosto visível, ancorada no topo e centralizada horizontalmente (!important para vencer o inline style do HTML) */
+  .hero__bg {
+    background-image: url("../imagens/professora.png") !important;
+    background-position: center top !important;
+    background-size: auto 100% !important;
+    background-repeat: no-repeat !important;
+  }
+
+  .hero__overlay {
+    background: linear-gradient(95deg, rgba(21, 69, 74, 0.94) 0%, rgba(21, 69, 74, 0.88) 55%, rgba(21, 69, 74, 0.50) 72%, rgba(21, 69, 74, 0.10) 100%) !important;
+  }
+
+  .hero__content {
+    margin: 0 auto;
+    width: 100%;
+    max-width: 100%;
+    padding: 2.2rem 1.1rem;
+  }
+
+  .hero__kicker {
+    font-size: 0.78rem;
+    margin-bottom: 1rem;
+  }
+
+  .hero__titulo {
+    font-size: clamp(2.1rem, 9vw, 2.8rem);
+    margin-bottom: 1rem;
+  }
+
+  .hero__subtitulo {
+    font-size: 1.05rem;
+    margin-bottom: 1.4rem;
+  }
+
+  .hero__ctas {
+    flex-direction: column;
+    gap: 0.8rem;
+    margin-bottom: 1.2rem;
+  }
+
+  .hero__ctas .btn {
+    width: 100%;
+  }
+
+  /* Seções e cartões mais compactos em mobile */
   section {
-    padding: 3.5rem 0;
+    padding: 2.6rem 0;
+  }
+
+  .card {
+    padding: 1.4rem;
+  }
+
+  .grid--2,
+  .grid--3 {
+    gap: 1rem;
+  }
+
+  .passo {
+    padding: 1.4rem 1.2rem;
+  }
+
+  .dicas__lista li {
+    padding: 0.7rem 0.9rem;
+    font-size: 0.95rem;
   }
 
   .contato__form {
-    padding: 1.8rem;
+    padding: 1.4rem;
+  }
+
+  /* Títulos de seção menores em mobile */
+  h2 {
+    font-size: 1.8rem;
+  }
+
+  .sobre__selo {
+    padding: 0.7rem 1rem;
+    bottom: 1rem;
+    left: 1rem;
+  }
+
+  .sobre__selo strong {
+    font-size: 1.5rem;
+  }
+
+  .btn {
+    padding: 0.9rem 1.4rem;
+    font-size: 1rem;
+  }
+
+  .whatsapp-float {
+    bottom: 16px;
+    right: 16px;
+    width: 52px;
+    height: 52px;
+  }
+
+  html {
+    scroll-padding-top: 72px;
   }
 }
